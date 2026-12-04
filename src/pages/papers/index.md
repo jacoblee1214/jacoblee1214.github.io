@@ -9,9 +9,9 @@ description: "로봇 학습 논문을 깊게 읽고, 공개된 수치를 재계�
 
 학회별로 묶었습니다. 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고, 묶음 안에서는 날짜 역순입니다.
 
-## 논문 (428)
+## 논문 (429)
 
-CoRL 2026 (197) · CoRL 2026 워크숍 (3) · IROS 2026 (23) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · NeurIPS 2026 (5) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (6) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (90) · 기술 보고서·블로그 (13)
+CoRL 2026 (197) · CoRL 2026 워크숍 (3) · IROS 2026 (23) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · NeurIPS 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (6) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (90) · 기술 보고서·블로그 (13)
 
 ### CoRL 2026 (197)
 
@@ -259,8 +259,9 @@ CoRL 2026 (197) · CoRL 2026 워크숍 (3) · IROS 2026 (23) · IROS 2026 워크
 - 2026-11-20 · [세계모델 안에서 정책을 평가할 수 있을까: Ctrl-World 읽기](/papers/ctrl_world/) — ICLR 2026 포스터 Ctrl-World를 표 재계산, 공식 코드 정적 대조, 작은 numpy 토이로 읽었습니다. 세계모델의 순위는 실로봇과 잘 맞지만 성공률은 전 행에서 낮게 나오고, 개선 44.7%p는 대조군 없이 나온 절대 차이입니다. 이 맥에서 논문 수치의 재현은 불가능합니다.
 - 2026-11-20 · [영상 모델을 로봇 정책으로: Cosmos Policy 읽기](/papers/cosmos_policy/) — 사전학습 영상 모델을 구조 변경 없이 로봇 정책으로 바꾸는 Cosmos Policy를 읽었습니다. LIBERO 평균 98.5%는 재계산과 맞지만 RoboCasa 상위권 차이는 확인되지 않습니다. 계획 효과의 수치는 본문에 없고, 학습 설정 일부와 계획 데이터는 공개되지 않았습니다.
 
-### NeurIPS 2026 (5)
+### NeurIPS 2026 (6)
 
+- 2026-12-05 · [VLA의 이득은 어디서 오는가: SimVLA 읽기](/papers/simvla/) — NeurIPS 2026 포스터 SimVLA를 표 재계산과 공식 코드 정적 대조로 읽었습니다. 표 값은 대부분 맞고, 본문 표의 SimVLA 값이 단일 시드의 최고 체크포인트라서 세 시드 평균보다 약 0.5점 높습니다. 귀속 위계의 순서는 Google Robot에서 뒤집히고, 구조 효과의 상한은 학습률 한 칸과 섞여 있습니다. 공개 코드는 LIBERO만 담고 학습 데이터 구성이 논문 서술과 다릅니다. 논문 수치의 재현은 이 맥에서 불가능합니다.
 - 2026-12-05 · [리셋 규칙이 몸의 순위를 바꿀까: Reset Dependence Is Embodied 읽기](/papers/reset_dependence/) — NeurIPS 2026 포스터 Reset Dependence Is Embodied를 공개 기록으로 다시 계산하고 공식 코드를 정적으로 읽었습니다. 표 1, 2, 3, 17의 주요 칸이 모두 다시 나오고, Floor와 VT의 Reset-free 손실 차이는 시작 높이를 통제해도 남습니다. 순위 상관의 일부는 컷오프가 작동하지 않거나 과하게 작동하는 몸에서 오고, SAC 패널의 가문 순서는 평균 비에서만 성립하며, 보류 시드 선택 유지율은 시드 잡음만으로 예측됩니다.
 - 2026-11-22 · [두 항 손실로 픽셀에서 세계모델 학습하기: LeWorldModel 읽기](/papers/leworldmodel/) — LeWorldModel은 다음 임베딩 예측 손실과 가우시안 정규화 항 두 개로 픽셀에서 끝까지 학습하는 JEPA 세계모델입니다. 표 값과 그림을 다시 계산하니 Push-T 우위는 뚜렷하지만 표 4 집계와 일부 표준편차는 맞지 않았고, 공식 코드는 논문 설정과 여러 곳에서 다릅니다. 맥에서 모델과 계획은 옮길 수 있지만 학습 재현은 어렵습니다.
 - 2026-11-20 · [행동과 영상을 한 모델에서 생성하기: WorldVLA 읽기](/papers/worldvla/) — WorldVLA를 표 재계산, 공식 코드(worldvla 브랜치) 정적 대조, numpy 검출력 toy로 읽었습니다. 행동 청크 어텐션 마스크의 효과(+22.6pp)는 크고 유의하지만, 세계 모델이 행동을 돕는다는 +4.4pp와 +1.5pp는 과제당 50회 설계로는 구별되지 않습니다. 서론 수치 두 개가 표와 맞지 않고, 공개 코드는 논문과 손실 가중 방식이 다릅니다.
